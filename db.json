@@ -1,0 +1,48 @@
+{
+  "products": [
+    {
+      "name": "Product AA",
+      "count": 2,
+      "imageUrl": "",
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "weight": "200g",
+      "comments": [],
+      "id": 1
+    },
+    {
+      "name": "Product bb",
+      "count": 3,
+      "imageUrl": "",
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "weight": "200g",
+      "comments": [],
+      "id": 2
+    },
+    {
+      "name": "zzz",
+      "count": 1,
+      "imageUrl": "",
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "weight": "1",
+      "comments": [],
+      "id": 4
+    }
+  ],
+  "comments": [
+    {
+      "productId": 1,
+      "description": "вафіваф",
+      "date": "02.10.2025, 17:58:36",
+      "id": 1
+    }
+  ]
+}
